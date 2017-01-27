@@ -1,0 +1,1 @@
+A deploy script is called when a [Project](/danbovey/Chappy/wiki/Project) is triggered to deploy. It is defined in the projects file as `script`.
