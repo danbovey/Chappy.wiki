@@ -1,10 +1,15 @@
 Please submit an issue if these do not solve your exact problem 😃.
 
--
+---
 
 **Couldn't load projects from file! `no such file or directory`**
 
 Check your `--projectsfilepath` flag points to a valid projects file.
+
+**The deploy script doesn't seem to be running?**
+
+- The deploy script should be executable. Make sure to run `chmod +x deploy.sh`.
+- Check the logs (`sudo systemctl status chappy.service` for linux) for any errors.
 
 **Received event for `<PROJECTNAME>` but no project found**
 
