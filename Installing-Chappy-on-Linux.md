@@ -48,6 +48,7 @@ Environment=PATH=/bin:/usr/bin:/usr/local/bin
 WantedBy=multi-user.target
 ```
 
+Make sure to replace `<LOCATION...>` with the location of your projects file and `<USER>` and `<GROUP>` with your user details.
 Refresh the systemctl daemon, enable and start the service.
 
 ```bash
