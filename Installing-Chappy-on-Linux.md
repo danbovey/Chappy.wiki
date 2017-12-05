@@ -10,7 +10,13 @@ You can also use `curl https://github.com/danbovey/Chappy/raw/master/build/chapp
 $ mv chappy-linux-amd64 chappy
 ```
 
-**3. Move it to a directory in your `$PATH`.**
+**3. Make it executable.**
+
+```bash
+$ chmod +x chappy
+```
+
+**4. Move it to a directory in your `$PATH`.**
 
 You can view what directories are in your path by typing `$PATH`. Usually, `/usr/local/bin` is available.
 
@@ -18,15 +24,15 @@ You can view what directories are in your path by typing `$PATH`. Usually, `/usr
 $ sudo mv chappy /usr/local/bin/chappy
 ```
 
-**4. Test it works by calling:**
+**5. Test it works by calling:**
 
 ```bash
 $ chappy
 ```
 
-**5. Follow the steps on the [README](https://github.com/danbovey/Chappy#creating-a-project) to create your projects file and deploy script and set up a webhook on github.com.**
+**6. Follow the steps on the [README](https://github.com/danbovey/Chappy#creating-a-project) to create your projects file and deploy script and set up a webhook on github.com.**
 
-**6. Run Chappy forever by creating a systemctl service**
+**7. Run Chappy forever by creating a systemctl service**
 
 Create a new service file within `/etc/systemd/system` called `chappy.service`
 
@@ -59,4 +65,4 @@ $ sudo systemctl start chappy.service
 
 `sudo systemctl status chappy.service` should output a successful message saying listening on the port and IP you chose.
 
-**7. Test the webhook and start committing!**
+**8. Test the webhook and start committing!**
